@@ -1,10 +1,31 @@
-import { Suspense, lazy, useEffect } from 'react';
+import { Suspense, lazy as reactLazy, useEffect } from 'react';
 import { Navigate, Outlet, Route, Routes, useLocation } from 'react-router-dom';
 import Footer from './components/Footer';
 import Loader from './components/Loader';
 import Navbar from './components/Navbar';
 import ProtectedRoute from './admin/components/ProtectedRoute';
 import useScrollReveal from './hooks/useScrollReveal';
+
+// After a new deploy, a tab opened on the old version asks for page files that no longer
+// exist. Reload once to pick up the new version instead of showing a blank page.
+const CHUNK_RELOAD_KEY = 'portfolio_chunk_reload';
+const lazy = (load) =>
+  reactLazy(() =>
+    load()
+      .then((module) => {
+        sessionStorage.removeItem(CHUNK_RELOAD_KEY);
+        return module;
+      })
+      .catch((error) => {
+        const key = CHUNK_RELOAD_KEY;
+        if (!sessionStorage.getItem(key)) {
+          sessionStorage.setItem(key, '1');
+          window.location.reload();
+          return new Promise(() => {});
+        }
+        throw error;
+      })
+  );
 
 const HomePage = lazy(() => import('./pages/HomePage'));
 const AboutPage = lazy(() => import('./pages/AboutPage'));

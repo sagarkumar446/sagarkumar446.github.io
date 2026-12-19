@@ -180,9 +180,9 @@ const ProjectCard = ({ project }) => {
       ) : null}
 
       <div className="card-content">
-        <div className="section-row between">
+        <div className="project-card-head">
           <h3>{project.title}</h3>
-          {project.role ? <span className="subtle">{project.role}</span> : null}
+          {project.role ? <span className="project-role">{project.role}</span> : null}
         </div>
 
         <p>{project.description}</p>

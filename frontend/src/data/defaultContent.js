@@ -54,10 +54,10 @@ export const DEFAULT_PROJECTS = [
       'Updated GitHub Actions Playwright workflow and added DB-prefix support for parallel CI runs.'
     ],
     technologies: [
-      { name: 'Playwright', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg' },
+      { name: 'Playwright', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg' },
       { name: 'JavaScript', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg' },
       { name: 'PHP', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg' },
-      { name: 'GitHub Actions', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg' }
+      { name: 'GitHub Actions', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg' }
     ],
     links: [
       { label: 'Repository', url: 'https://github.com/krayin/laravel-crm' },
@@ -89,7 +89,7 @@ export const DEFAULT_PROJECTS = [
     technologies: [
       { name: 'PHPUnit', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg' },
       { name: 'PHP', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg' },
-      { name: 'Laravel', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-plain.svg' }
+      { name: 'Laravel', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg' }
     ],
     links: [
       { label: 'Test Cases Repo', url: 'https://github.com/sagarkumar446/krayin-rest-api-test-cases' }
@@ -132,7 +132,7 @@ export const DEFAULT_PROJECTS = [
     githubUrl: 'https://github.com/sagarkumar446/restorent_management_system',
     liveUrl: '',
     imagePath: '',
-    featured: false,
+    featured: true,
     sortOrder: 3,
     createdAt: '2026-03-04T00:00:00.000Z',
     updatedAt: '2026-03-04T00:00:00.000Z'
@@ -153,7 +153,7 @@ export const DEFAULT_PROJECTS = [
     technologies: [
       { name: 'React', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg' },
       { name: 'Vite', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg' },
-      { name: 'GitHub Actions', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg' }
+      { name: 'GitHub Actions', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg' }
     ],
     links: [
       { label: 'Source Code', url: 'https://github.com/sagarkumar446/sagarkumar446.github.io' },

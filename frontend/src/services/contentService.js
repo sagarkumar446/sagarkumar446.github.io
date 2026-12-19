@@ -1,6 +1,15 @@
 import { buildDefaultContentState } from '../data/defaultContent';
 
-const STORAGE_KEY = 'portfolio_static_content_v2';
+// The key includes a hash of the built-in content, so visitors' saved copies reset
+// automatically whenever the content in the code changes.
+const hashString = (value) => {
+  let hash = 5381;
+  for (let i = 0; i < value.length; i += 1) {
+    hash = ((hash << 5) + hash + value.charCodeAt(i)) | 0;
+  }
+  return (hash >>> 0).toString(36);
+};
+const STORAGE_KEY = `portfolio_static_content_${hashString(JSON.stringify(buildDefaultContentState()))}`;
 const MESSAGES_KEY = 'portfolio_static_messages_v1';
 
 const nowIso = () => new Date().toISOString();
