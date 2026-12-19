@@ -3,18 +3,14 @@ import { Link } from 'react-router-dom';
 import Loader from '../components/Loader';
 import SectionHeader from '../components/SectionHeader';
 import usePageMeta from '../hooks/usePageMeta';
+import { PAGE_SEO } from '../seo/pages';
 import contentService from '../services/contentService';
 
 const BlogPage = () => {
   const [blogs, setBlogs] = useState([]);
   const [loading, setLoading] = useState(true);
 
-  usePageMeta({
-    title: 'Blog | Sagar Kumar — Testing, Automation & Development',
-    description:
-      'Technical blog by Sagar Kumar covering Playwright automation, REST API testing, Java, Spring Boot, React, CI/CD, GitHub Actions, and software quality engineering.',
-    path: '/blog'
-  });
+  usePageMeta(PAGE_SEO.blog);
 
   useEffect(() => {
     const load = async () => {

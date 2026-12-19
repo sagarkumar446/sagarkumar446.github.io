@@ -1,9 +1,11 @@
+import { BLOG_POSTS } from './blogPosts.js';
+
 export const DEFAULT_ABOUT = {
   _id: 'about-1',
   fullName: 'Sagar Kumar',
-  headline: 'QA Automation Engineer & Full-Stack Developer',
+  headline: 'QA Automation Engineer & Java Full Stack Developer',
   shortBio:
-    'QA Automation Engineer at Webkul specializing in Playwright E2E automation, REST API testing, and CI/CD, with full-stack development across Java, Spring Boot, and React.',
+    'QA Automation Engineer (SDET) at Webkul specializing in Playwright E2E automation, Selenium, REST API testing and CI/CD, and a Java Full Stack Developer working with Java, Spring Boot and React.',
   detailedBio:
     "I am a QA Automation Engineer at Webkul with over 2 years of experience in manual and automation testing, working on open-source products like Krayin CRM and Bagisto. I build Playwright E2E suites using the Page Object Model, test REST APIs with Postman and PHPUnit, and drive CI/CD with GitHub Actions and Docker. Alongside testing, I build full-stack applications with React, Spring Boot, and relational databases, which gives me a well-rounded view of the entire SDLC.",
   techStack: [
@@ -242,53 +244,7 @@ export const DEFAULT_SKILLS = [
   { _id: 'skill-31', category: 'Concepts', name: 'Page Object Model', level: 88, icon: '', sortOrder: 5 }
 ];
 
-export const DEFAULT_BLOGS = [
-  {
-    _id: 'blog-1',
-    title: 'Building A Portfolio That Is Easy To Update',
-    slug: 'building-a-portfolio-that-is-easy-to-update',
-    excerpt:
-      'A practical approach to managing portfolio content dynamically and keeping the frontend performant.',
-    content:
-      'This portfolio runs fully on GitHub Pages in static mode. Content updates are stored in browser localStorage through the admin panel.',
-    tags: ['portfolio', 'react', 'frontend'],
-    coverImage: '',
-    isPublished: true,
-    publishedAt: '2026-03-04T00:00:00.000Z',
-    createdAt: '2026-03-04T00:00:00.000Z',
-    updatedAt: '2026-03-04T00:00:00.000Z'
-  },
-  {
-    _id: 'blog-2',
-    title: 'End-to-End Testing With Playwright: What I Learned',
-    slug: 'e2e-testing-with-playwright',
-    excerpt:
-      'Lessons from building 18+ Playwright E2E suites with the Page Object Model across enterprise admin modules.',
-    content:
-      'Writing reliable end-to-end tests with Playwright and the Page Object Model across enterprise admin modules. Includes tips on selectors, fixtures, retries, and CI integration with GitHub Actions.',
-    tags: ['playwright', 'testing', 'e2e'],
-    coverImage: '',
-    isPublished: true,
-    publishedAt: '2026-03-10T00:00:00.000Z',
-    createdAt: '2026-03-10T00:00:00.000Z',
-    updatedAt: '2026-03-10T00:00:00.000Z'
-  },
-  {
-    _id: 'blog-3',
-    title: 'REST API Testing With Postman and PHPUnit',
-    slug: 'rest-api-testing-postman-phpunit',
-    excerpt:
-      'How I test REST APIs using Postman collections and PHPUnit, covering auth, schemas, and status codes.',
-    content:
-      'A guide to REST API testing using Postman collections and PHPUnit tests, covering authentication (Sanctum), request/response schemas, status codes, and data integrity.',
-    tags: ['api', 'testing', 'phpunit'],
-    coverImage: '',
-    isPublished: true,
-    publishedAt: '2026-03-15T00:00:00.000Z',
-    createdAt: '2026-03-15T00:00:00.000Z',
-    updatedAt: '2026-03-15T00:00:00.000Z'
-  }
-];
+export const DEFAULT_BLOGS = BLOG_POSTS;
 
 export const DEFAULT_RESUME = {
   _id: 'resume-1',

@@ -1,6 +1,6 @@
 import { buildDefaultContentState } from '../data/defaultContent';
 
-const STORAGE_KEY = 'portfolio_static_content_v1';
+const STORAGE_KEY = 'portfolio_static_content_v2';
 const MESSAGES_KEY = 'portfolio_static_messages_v1';
 
 const nowIso = () => new Date().toISOString();

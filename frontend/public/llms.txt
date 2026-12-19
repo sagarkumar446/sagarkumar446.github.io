@@ -1,0 +1,37 @@
+# Sagar Kumar — QA Automation Engineer & Java Full Stack Developer
+
+> Sagar Kumar is a QA Automation Engineer (SDET) at Webkul Software Pvt. Ltd. in Noida, India, and a Java Full Stack Developer. He builds Playwright end-to-end test automation (Page Object Model), tests REST APIs with Postman and PHPUnit, runs CI/CD with GitHub Actions and Docker, and develops full-stack applications with Java, Spring Boot, Hibernate, React and SQL. Open to QA Automation Engineer, SDET and Java Full Stack Developer roles in Noida, Delhi NCR or remote.
+
+## Profile
+- Name: Sagar Kumar
+- Roles: QA Automation Engineer, SDET, Automation Test Engineer, Java Full Stack Developer
+- Current: QA Automation Engineer at Webkul Software Pvt. Ltd. (Jan 2025 – present) — Krayin CRM and Bagisto
+- Previous: Software Developer Intern, Trayistats AI Technologies (Aug–Nov 2024); Full-Stack Developer Intern, QSpiders (Jul 2023 – Aug 2024)
+- Location: Noida, Uttar Pradesh, India (from Meerut)
+- Email: sagarkumar020599@gmail.com
+
+## Skills
+- Test automation: Playwright (TypeScript/JavaScript, Page Object Model), Selenium, PHPUnit
+- API testing: Postman, Swagger, REST, authentication, schema validation, negative/boundary testing
+- Testing: functional, regression, smoke, sanity, E2E, test case design, bug lifecycle, STLC, Agile/Scrum
+- CI/CD and DevOps: GitHub Actions, Docker, Git, Linux
+- Java full stack: Java, Spring Boot, Hibernate/JPA, React, Redux Toolkit, Tailwind CSS, MySQL, PostgreSQL
+
+## Highlights
+- 24+ merged pull requests to Krayin CRM (krayin/laravel-crm, open source): Playwright E2E specs, PHPUnit tests, CI workflow
+- 18+ Playwright E2E suites for CRM admin modules
+- Restaurant Management System: Spring Boot 3 + React 18, 24 REST endpoints, OTP login, Razorpay payments
+
+## Pages
+- [Home](https://sagarkumar446.github.io/)
+- [About](https://sagarkumar446.github.io/about)
+- [Experience](https://sagarkumar446.github.io/experience)
+- [Projects](https://sagarkumar446.github.io/projects)
+- [Skills](https://sagarkumar446.github.io/skills)
+- [Blog](https://sagarkumar446.github.io/blog)
+- [Contact](https://sagarkumar446.github.io/contact)
+- [Resume (PDF)](https://sagarkumar446.github.io/resume.pdf)
+
+## Elsewhere
+- [GitHub](https://github.com/sagarkumar446)
+- [LinkedIn](https://www.linkedin.com/in/sagar-kumar-java-developer)

@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import Loader from '../components/Loader';
 import ProjectCard from '../components/ProjectCard';
 import usePageMeta from '../hooks/usePageMeta';
+import { PAGE_SEO } from '../seo/pages';
 import { buildAssetUrl } from '../services/api';
 import contentService from '../services/contentService';
 import { SDLC_PIPELINE } from '../data/defaultContent';
@@ -92,8 +93,8 @@ const TypingHero = ({ about }) => {
         </div>
 
         <p className="subtle hero-bio">
-          QA Automation Engineer at Webkul — building reliable Playwright E2E suites, testing REST APIs, and
-          driving CI/CD. Full-stack developer who understands the entire SDLC.
+          QA Automation Engineer (SDET) at Webkul in Noida — building reliable Playwright E2E suites, testing
+          REST APIs, and driving CI/CD. Java Full Stack Developer (Spring Boot, React) who understands the entire SDLC.
         </p>
 
         <div className="row gap-sm wrap hero-actions">
@@ -192,12 +193,7 @@ const HomePage = () => {
   const [resume, setResume] = useState(null);
   const [loading, setLoading] = useState(true);
 
-  usePageMeta({
-    title: 'Sagar Kumar | QA Automation Engineer & Full-Stack Developer',
-    description:
-      'QA Automation Engineer at Webkul specializing in Playwright E2E automation, REST API testing, CI/CD, and full-stack development with Java, Spring Boot and React.',
-    path: '/'
-  });
+  usePageMeta(PAGE_SEO.home);
 
   useEffect(() => {
     const load = async () => {

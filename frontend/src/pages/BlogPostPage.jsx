@@ -3,6 +3,7 @@ import { Link, useParams } from 'react-router-dom';
 import Loader from '../components/Loader';
 import usePageMeta from '../hooks/usePageMeta';
 import contentService from '../services/contentService';
+import { toContentBlocks } from '../utils/contentBlocks';
 
 const BlogPostPage = () => {
   const { slug } = useParams();
@@ -79,7 +80,21 @@ const BlogPostPage = () => {
           </span>
         ))}
       </div>
-      <p style={{ whiteSpace: 'pre-wrap' }}>{blog.content}</p>
+      {toContentBlocks(blog.content).map((block, index) => {
+        if (block.type === 'h2') {
+          return <h2 key={index}>{block.text}</h2>;
+        }
+        if (block.type === 'ul') {
+          return (
+            <ul key={index}>
+              {block.items.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          );
+        }
+        return <p key={index}>{block.text}</p>;
+      })}
     </article>
   );
 };

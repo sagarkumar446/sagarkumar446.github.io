@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import Loader from '../components/Loader';
 import SectionHeader from '../components/SectionHeader';
 import usePageMeta from '../hooks/usePageMeta';
+import { PAGE_SEO } from '../seo/pages';
 import { buildAssetUrl } from '../services/api';
 import contentService from '../services/contentService';
 
@@ -10,12 +11,7 @@ const AboutPage = () => {
   const [groupedSkills, setGroupedSkills] = useState({});
   const [loading, setLoading] = useState(true);
 
-  usePageMeta({
-    title: 'About Sagar Kumar | QA Automation & Full-Stack Developer',
-    description:
-      'About Sagar Kumar — QA Automation Engineer at Webkul skilled in Playwright, REST API testing, and CI/CD, with full-stack development across Java, Spring Boot, React, and SQL.',
-    path: '/about'
-  });
+  usePageMeta(PAGE_SEO.about);
 
   useEffect(() => {
     const load = async () => {

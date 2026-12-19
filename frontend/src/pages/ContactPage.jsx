@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import SectionHeader from '../components/SectionHeader';
 import usePageMeta from '../hooks/usePageMeta';
+import { PAGE_SEO } from '../seo/pages';
 import contentService from '../services/contentService';
 
 const FORMRSPREE_ENDPOINT =
@@ -18,12 +19,7 @@ const ContactPage = () => {
   const [status, setStatus] = useState('');
   const [about, setAbout] = useState(null);
 
-  usePageMeta({
-    title: 'Contact Sagar Kumar | QA Automation & Full-Stack Developer',
-    description:
-      'Contact Sagar Kumar, QA Automation Engineer and full-stack developer, about QA automation, REST API testing, CI/CD, or full-stack development opportunities.',
-    path: '/contact'
-  });
+  usePageMeta(PAGE_SEO.contact);
 
   useEffect(() => {
     const load = async () => {

@@ -2,18 +2,14 @@ import { useEffect, useState } from 'react';
 import Loader from '../components/Loader';
 import SectionHeader from '../components/SectionHeader';
 import usePageMeta from '../hooks/usePageMeta';
+import { PAGE_SEO } from '../seo/pages';
 import contentService from '../services/contentService';
 
 const ExperiencePage = () => {
   const [items, setItems] = useState([]);
   const [loading, setLoading] = useState(true);
 
-  usePageMeta({
-    title: 'Experience | Sagar Kumar — QA Automation Engineer at Webkul',
-    description:
-      'Professional experience of Sagar Kumar — QA Automation Engineer at Webkul working on Playwright E2E automation and REST API testing for Krayin CRM, with earlier roles in full-stack development.',
-    path: '/experience'
-  });
+  usePageMeta(PAGE_SEO.experience);
 
   useEffect(() => {
     const load = async () => {

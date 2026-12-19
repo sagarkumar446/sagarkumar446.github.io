@@ -1,6 +1,30 @@
+# Sagar Kumar — QA Automation Engineer & Java Full Stack Developer
+# All search engines and AI assistants are welcome to read this portfolio.
 User-agent: *
 Allow: /
 Disallow: /admin
-Disallow: /404
+
+User-agent: GPTBot
+Allow: /
+Disallow: /admin
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /admin
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /admin
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /admin
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /admin
+
+User-agent: Google-Extended
+Allow: /
 
 Sitemap: https://sagarkumar446.github.io/sitemap.xml

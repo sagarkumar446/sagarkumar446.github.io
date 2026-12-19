@@ -2,18 +2,14 @@ import { useEffect, useState } from 'react';
 import Loader from '../components/Loader';
 import SectionHeader from '../components/SectionHeader';
 import usePageMeta from '../hooks/usePageMeta';
+import { PAGE_SEO } from '../seo/pages';
 import contentService from '../services/contentService';
 
 const SkillsPage = () => {
   const [grouped, setGrouped] = useState({});
   const [loading, setLoading] = useState(true);
 
-  usePageMeta({
-    title: 'Skills | Sagar Kumar — Java, Spring Boot, React, Playwright',
-    description:
-      'Technical skills of Sagar Kumar across QA automation (Playwright, Selenium, PHPUnit), API testing (Postman, REST), CI/CD (GitHub Actions, Docker), and full-stack development (Java, Spring Boot, React, SQL).',
-    path: '/skills'
-  });
+  usePageMeta(PAGE_SEO.skills);
 
   useEffect(() => {
     const load = async () => {

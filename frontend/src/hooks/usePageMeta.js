@@ -1,11 +1,11 @@
 import { useEffect } from 'react';
+import { PAGE_SEO, SITE_URL } from '../seo/pages';
 
-const BASE_URL = 'https://sagarkumar446.github.io';
+const BASE_URL = SITE_URL;
 
 const SITE_META = {
-  title: 'Sagar Kumar | QA Automation Engineer & Full-Stack Developer',
-  description:
-    'QA Automation Engineer at Webkul specializing in Playwright E2E automation, REST API testing, CI/CD, and full-stack development with Java, Spring Boot and React.'
+  title: PAGE_SEO.home.title,
+  description: PAGE_SEO.home.description
 };
 
 const ensureMetaTag = (attr, value) => {

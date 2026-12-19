@@ -3,18 +3,14 @@ import Loader from '../components/Loader';
 import ProjectCard from '../components/ProjectCard';
 import SectionHeader from '../components/SectionHeader';
 import usePageMeta from '../hooks/usePageMeta';
+import { PAGE_SEO } from '../seo/pages';
 import contentService from '../services/contentService';
 
 const ProjectsPage = () => {
   const [projects, setProjects] = useState([]);
   const [loading, setLoading] = useState(true);
 
-  usePageMeta({
-    title: 'Projects | Sagar Kumar — QA Automation & Full-Stack Development',
-    description:
-      'Explore projects by Sagar Kumar, a QA Automation Engineer and full-stack developer — including Playwright E2E automation and REST API test cases for Krayin CRM, plus Spring Boot and React applications.',
-    path: '/projects'
-  });
+  usePageMeta(PAGE_SEO.projects);
 
   useEffect(() => {
     const load = async () => {
